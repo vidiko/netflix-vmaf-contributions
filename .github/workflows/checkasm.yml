@@ -3,6 +3,7 @@ name: checkasm
 on:
   push:
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
 
 env:
   DEBIAN_FRONTEND: noninteractive
